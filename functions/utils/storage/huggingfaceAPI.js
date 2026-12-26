@@ -181,7 +181,6 @@ export class HuggingFaceAPI {
         }
 
         // 基本上传
-        console.log('Uploading to LFS (basic):', href);
         const response = await fetch(href, {
             method: 'PUT',
             headers: header || {},
